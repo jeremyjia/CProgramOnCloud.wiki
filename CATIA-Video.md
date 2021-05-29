@@ -1,7 +1,9 @@
 ### Catia视频学习资料
 
+基本指令
 https://www.bilibili.com/video/BV1x4411z7jm?p=7&spm_id_from=pageDriver
 
 https://www.bilibili.com/video/BV12b411N7x5?from=search&seid=8333695397739230692
 
+案例讲解
 https://www.bilibili.com/video/BV1K4411h7R7?p=25
