@@ -10,8 +10,8 @@ https://www.bilibili.com/video/BV12b411N7x5?from=search&seid=8333695397739230692
 https://www.bilibili.com/video/BV1K4411h7R7?p=25
 
 网站资料：
-http://www.iw168.cn/news/list_5.html
 
+http://www.iw168.cn/news/list_5.html
 https://www.mfcad.com/catia/ercikaifa
 
 ### 创成式曲面设计：
