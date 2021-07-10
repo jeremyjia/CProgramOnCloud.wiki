@@ -14,5 +14,10 @@ https://www.bilibili.com/video/BV1K4411h7R7?p=25
 http://www.iw168.cn/news/list_5.html
 https://www.mfcad.com/catia/ercikaifa
 
+英文文档：
+http://www.maruf.ca/files/caadoc/CAACenV5Default.htm
+
+
+
 ### 创成式曲面设计：
 https://www.bilibili.com/video/BV17A41147RS?p=3
